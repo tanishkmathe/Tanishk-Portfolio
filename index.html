@@ -6,144 +6,417 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Tanishk | Personal Portfolio</title>
+    <title>Tanishk Mathe | Portfolio</title>
 
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- Navigation Bar -->
-    <header>
-        <nav>
-            <h2 class="logo">Tanishk.</h2>
+    <!-- NAVBAR -->
+    <header class="navbar">
 
-            <ul>
+        <div class="logo">Tanishk</div>
+
+        <nav>
+            <ul class="nav-links">
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
                 <li><a href="#contact">Contact</a></li>
+                <li>
+                    <button id="themeToggle" class="secondary-btn" type="button">
+                        Light Mode
+                    </button>
+                </li>
             </ul>
-
-            <button id="theme-toggle">☀️ Light Mode</button>
         </nav>
+
     </header>
 
-    <!-- Home Section -->
-    <section id="home">
-        <h1>Hi, I'm Tanishk</h1>
 
-        <h2>B.Tech Student | CSE (Data Science)</h2>
+    <!-- HOME SECTION -->
+    <section id="home" class="hero">
 
-        <p>
-            I am passionate about programming, technology
-            and learning new things.
-        </p>
+        <div class="hero-content">
 
-        <a href="#about" class="btn">Explore More</a>
-    </section>
+            <div class="status">
+                Student Developer | Learning & Building
+            </div>
 
-    <!-- About Me Section -->
-    <section id="about">
-        <h2>About Me</h2>
-
-        <p>
-            I am a first-year B.Tech student at SOIT, RGPV Bhopal,
-            specializing in Computer Science and Data Science.
-
-            I am interested in programming and technology.
-            Currently, I am learning Python and C language
-            to improve my technical skills.
-        </p>
-    </section>
-
-    <!-- Skills Section -->
-    <section id="skills">
-        <h2>My Skills</h2>
-
-        <ul>
-            <li>Python (Basic)</li>
-            <li>C Language (Learning)</li>
-            <li>HTML</li>
-            <li>CSS</li>
-            <li>JavaScript (Beginner)</li>
-            <li>Problem Solving</li>
-        </ul>
-    </section>
-
-    <!-- Projects Section -->
-    <section id="projects">
-        <h2>My Projects</h2>
-
-        <p>
-            Here are some of my learning projects and practical work.
-        </p>
-
-        <div class="project-card">
-            <h3>Personal Portfolio Website</h3>
+            <h1>
+                Hi, I'm <span>Tanishk Mathe</span>
+            </h1>
 
             <p>
-                A responsive personal portfolio website developed
-                using HTML, CSS and JavaScript.
-                It includes Dark/Light Mode and scroll animations.
+                I am a B.Tech student specializing in Computer Science
+                and Data Science at SOIT, RGPV Bhopal. I am interested
+                in programming, technology and building new things.
+                Currently, I am learning Python, C and Web Development.
             </p>
 
-            <span>HTML | CSS | JavaScript</span>
+            <div class="hero-buttons">
+
+                <a href="#projects" class="primary-btn">
+                    View My Projects
+                </a>
+
+                <a href="#contact" class="secondary-btn">
+                    Contact Me
+                </a>
+
+            </div>
+
         </div>
 
-        <div class="project-card">
-            <h3>Python Practice Programs</h3>
 
-            <p>
-                A collection of beginner-level Python programs
-                created while learning programming concepts,
-                loops, functions and problem solving.
+        <div class="hero-card">
+
+            <div class="profile-circle">
+                TM
+            </div>
+
+            <h2>Tanishk Mathe</h2>
+
+            <p class="profile-line">
+                B.Tech - CSE (Data Science)
             </p>
 
-            <span>Python</span>
-        </div>
-
-        <div class="project-card">
-            <h3>Currently Learning</h3>
-
-            <p>
-                Exploring programming concepts and developing
-                new projects to improve my technical knowledge.
+            <p class="profile-line">
+                SOIT, RGPV Bhopal
             </p>
 
-            <span>Learning and Development</span>
+            <div class="profile-tag">
+                First Year Student
+            </div>
+
         </div>
+
     </section>
 
-    <!-- Contact Section -->
-    <section id="contact">
-        <h2>Contact Me</h2>
 
-        <p>
-            Feel free to connect with me for learning,
-            collaboration and opportunities.
-        </p>
+    <!-- ABOUT SECTION -->
+    <section id="about" class="section">
 
-        <p>Email: your-email@example.com</p>
-
-        <p>Location: Gwalior, Madhya Pradesh</p>
-
-        <div class="social-links">
-            <a href="https://github.com/" target="_blank">GitHub</a>
-
-            <a href="https://www.linkedin.com/" target="_blank">
-                LinkedIn
-            </a>
+        <div class="section-heading">
+            <h2>About Me</h2>
+            <p>Know more about my background and interests.</p>
         </div>
+
+
+        <div class="about-content">
+
+            <div class="about-card">
+
+                <h3>My Story</h3>
+
+                <p>
+                    I am a first-year B.Tech student pursuing Computer
+                    Science and Data Science at SOIT, RGPV Bhopal.
+                    I completed my schooling in Gwalior, Madhya Pradesh.
+                    I have a basic understanding of Python and am
+                    currently learning C programming and Web Development.
+                    I enjoy exploring technology and learning new skills.
+                </p>
+
+            </div>
+
+
+            <div class="about-card">
+
+                <h3>My Goals</h3>
+
+                <p>
+                    My goal is to improve my programming knowledge,
+                    develop practical projects and become a skilled
+                    developer. I believe in continuous learning,
+                    teamwork and improving myself through practical
+                    experience.
+                </p>
+
+            </div>
+
+        </div>
+
     </section>
 
-    <!-- Footer -->
+
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="section">
+
+        <div class="section-heading">
+            <h2>My Skills</h2>
+            <p>Technologies and skills I am learning.</p>
+        </div>
+
+
+        <div class="skills-grid">
+
+            <div class="skill-card">
+                <h3>Programming</h3>
+                <p>Python - Basic</p>
+                <p>C Programming - Learning</p>
+            </div>
+
+
+            <div class="skill-card">
+                <h3>Web Development</h3>
+                <p>HTML5 - Basic</p>
+                <p>CSS3 - Basic</p>
+                <p>JavaScript - Beginner</p>
+            </div>
+
+
+            <div class="skill-card">
+                <h3>Tools</h3>
+                <p>Visual Studio Code</p>
+                <p>GitHub</p>
+            </div>
+
+
+            <div class="skill-card">
+                <h3>Other Skills</h3>
+                <p>Research & Planning</p>
+                <p>Problem Solving</p>
+                <p>Teamwork</p>
+                <p>Communication</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="section">
+
+        <div class="section-heading">
+            <h2>My Projects</h2>
+            <p>Some of my learning and team projects.</p>
+        </div>
+
+
+        <div class="projects-grid">
+
+
+            <!-- PROJECT 1 -->
+            <div class="project-card">
+
+                <div class="project-number">
+                    PROJECT 01 | TEAM PROJECT
+                </div>
+
+                <h3>Smart Wet & Dry Waste-Sorting Dustbin</h3>
+
+                <p>
+                    A smart waste-management system developed using
+                    Arduino. It uses a rain sensor to detect moisture
+                    and a servo motor to move the sorting mechanism,
+                    directing waste into separate wet and dry compartments.
+                </p>
+
+                <p>
+                    <strong>My Contribution:</strong>
+                    Research and project planning, including studying
+                    the required components and working mechanism.
+                </p>
+
+                <div class="tech-tags">
+                    <span>Arduino Uno</span>
+                    <span>Rain Sensor</span>
+                    <span>Servo Motor</span>
+                    <span>Automation</span>
+                </div>
+
+            </div>
+
+
+            <!-- PROJECT 2 -->
+            <div class="project-card">
+
+                <div class="project-number">
+                    PROJECT 02 | PERSONAL PROJECT
+                </div>
+
+                <h3>Personal Portfolio Website</h3>
+
+                <p>
+                    A personal portfolio website created to showcase
+                    my introduction, education, skills, projects
+                    and contact information using frontend technologies.
+                </p>
+
+                <p>
+                    <strong>My Contribution:</strong>
+                    Website design, HTML structure, CSS styling
+                    and JavaScript functionality.
+                </p>
+
+                <div class="tech-tags">
+                    <span>HTML5</span>
+                    <span>CSS3</span>
+                    <span>JavaScript</span>
+                </div>
+
+            </div>
+
+
+            <!-- PROJECT 3 -->
+            <div class="project-card">
+
+                <div class="project-number">
+                    PROJECT 03 | LEARNING PROJECT
+                </div>
+
+                <h3>Python Practice Programs</h3>
+
+                <p>
+                    A collection of Python programs created while
+                    learning programming fundamentals, including
+                    variables, conditions, loops, functions and
+                    basic problem-solving.
+                </p>
+
+                <p>
+                    <strong>My Contribution:</strong>
+                    Writing programs and practising programming
+                    concepts to improve logical thinking.
+                </p>
+
+                <div class="tech-tags">
+                    <span>Python</span>
+                    <span>Problem Solving</span>
+                    <span>Programming</span>
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- EDUCATION SECTION -->
+    <section id="education" class="section">
+
+        <div class="section-heading">
+            <h2>Education</h2>
+            <p>My academic background.</p>
+        </div>
+
+
+        <div class="education-card">
+
+            <div class="education-date">
+                2026 - Present
+            </div>
+
+            <h3>B.Tech - Computer Science (Data Science)</h3>
+
+            <p>
+                School of Information Technology (SOIT),
+                RGPV, Bhopal
+            </p>
+
+            <span class="education-tag">
+                Currently Pursuing
+            </span>
+
+        </div>
+
+
+        <div class="education-card">
+
+            <div class="education-date">
+                Class 12
+            </div>
+
+            <h3>Pragati Vidya Peeth</h3>
+
+            <p>
+                Gwalior, Madhya Pradesh
+            </p>
+
+            <span class="education-tag">
+                85%
+            </span>
+
+        </div>
+
+
+        <div class="education-card">
+
+            <div class="education-date">
+                Class 10
+            </div>
+
+            <h3>C.B.S. Convent H.S. School No. 2</h3>
+
+            <p>
+                Gwalior, Madhya Pradesh
+            </p>
+
+            <span class="education-tag">
+                78%
+            </span>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="section">
+
+        <div class="section-heading">
+            <h2>Contact Me</h2>
+            <p>Let's connect and learn together.</p>
+        </div>
+
+
+        <div class="contact-card">
+
+            <p>
+                I am always interested in learning new things,
+                exploring technology and connecting with people.
+            </p>
+
+            <div class="social-links">
+
+                <a href="https://github.com/" target="_blank">
+                    GitHub
+                </a>
+
+                <a href="https://www.linkedin.com/" target="_blank">
+                    LinkedIn
+                </a>
+
+                <a href="mailto:your-email@example.com">
+                    Email
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
     <footer>
-        <p>© 2026 Tanishk. All Rights Reserved.</p>
+
+        <p>
+            © 2026 Tanishk Mathe. All Rights Reserved.
+        </p>
+
     </footer>
+
 
     <script src="script.js"></script>
 
 </body>
+
 </html>

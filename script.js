@@ -1,52 +1,53 @@
 
-// Welcome message
-console.log("Welcome to Tanishk's Portfolio!");
+// ===== DARK MODE / LIGHT MODE TOGGLE =====
 
-// Dark and Light Mode Toggle
-const themeButton = document.querySelector("#theme-toggle");
+const themeToggle = document.getElementById("themeToggle");
 
-themeButton.addEventListener("click", function () {
+themeToggle.addEventListener("click", function () {
 
-    document.body.classList.toggle("light-mode");
+    document.body.classList.toggle("light-theme");
 
-    if (document.body.classList.contains("light-mode")) {
-        themeButton.textContent = "🌙 Dark Mode";
+    if (document.body.classList.contains("light-theme")) {
+        themeToggle.textContent = "Dark Mode";
     } else {
-        themeButton.textContent = "☀️ Light Mode";
+        themeToggle.textContent = "Light Mode";
     }
 
 });
 
-// Explore More Button
-const exploreButton = document.querySelector(".btn");
 
-exploreButton.addEventListener("click", function () {
-    console.log("Welcome! Thanks for exploring my portfolio.");
-});
+// ===== SCROLL REVEAL ANIMATION =====
 
-// Scroll Reveal Animation
 const revealElements = document.querySelectorAll(
-    "section, .project-card"
+    ".section, .hero-card, .about-card, .skill-card, .project-card, .education-card, .contact-card"
 );
 
+const revealObserver = new IntersectionObserver(
+    function (entries, observer) {
+
+        entries.forEach(function (entry) {
+
+            if (entry.isIntersecting) {
+
+                entry.target.classList.add("show");
+
+                observer.unobserve(entry.target);
+
+            }
+
+        });
+
+    },
+    {
+        threshold: 0.12
+    }
+);
+
+
 revealElements.forEach(function (element) {
+
     element.classList.add("reveal");
-});
 
-const observer = new IntersectionObserver(function (entries) {
+    revealObserver.observe(element);
 
-    entries.forEach(function (entry) {
-
-        if (entry.isIntersecting) {
-            entry.target.classList.add("show");
-        }
-
-    });
-
-}, {
-    threshold: 0.15
-});
-
-revealElements.forEach(function (element) {
-    observer.observe(element);
 });
